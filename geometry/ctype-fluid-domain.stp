@@ -1,7 +1,7 @@
 ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION( ( 'STEP Version 203' ), '1' );
-FILE_NAME( 'D:/CFD/geometry/ctype-fluid-domain.stp', '12/20/26 04:40:44', ( 'gaaga' ), ( '  ' ), 'PSStep 21.0.47', 'DesignModeler STEP Output', '  ' );
+FILE_NAME( 'ctype-fluid-domain.stp', '12/20/26 04:40:44', ( '' ), ( '  ' ), 'PSStep 21.0.47', 'DesignModeler STEP Output', '  ' );
 FILE_SCHEMA( ( 'CONFIG_CONTROL_DESIGN' ) );
 ENDSEC;
 DATA;
