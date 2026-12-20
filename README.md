@@ -32,5 +32,5 @@ Steady-state SST k-omega RANS validation of the \*\*NACA 2412\*\* airfoil at \*\
 
 \## Reference
 
-\- Benchmark: NASA CR-197497 (linked externally; PDF omitted from repo).
+\- Benchmark: NASA CR-197497 (Seetharam, H. C., Rodgers, E. J., & Wentz, W. H., Jr. *Experimental Studies of Flow Separation of the NACA 2412 Airfoil at Low Speeds*. NASA Contractor Report NASA-CR-197497 (Report AR77-3; NTRS Document ID: 19950002355). URL: https://ntrs.nasa.gov/citations/19950002355).
 
