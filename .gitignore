@@ -1,0 +1,27 @@
+# Ansys Fluent solver binaries, logs, and temp files
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.trn
+*.bak
+*.log
+transcript*.txt
+fluent-*.trn
+solution-data/
+
+# Auto-generated Fluent/report previews you excluded
+index.html
+*_files/
+
+# Reference PDFs (linked externally instead of committed)
+*.pdf
+
+# Office lock/temp files & Excel autosaves
+~$*
+*.tmp
+
+# Windows & macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
