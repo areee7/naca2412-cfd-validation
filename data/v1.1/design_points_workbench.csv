@@ -1,0 +1,13 @@
+﻿# 
+# 12/28/2026 22:29:32
+# The parameters defined in the project are:
+# ,P1 - AOA [degree],P3 - cd-op,P4 - cl-op
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P3,P4
+DP 0,3.9999999954293322,0.010758348,0.63931615
+DP 1,14.4,0.027235495,1.5400461
+DP 2,8.3,0.013896825,1.073769
+DP 3,0,0.0096865736,0.21129173
+DP 4,12.4,0.020665015,1.4222142
+DP 5,16.4,0.039787512,1.5861951

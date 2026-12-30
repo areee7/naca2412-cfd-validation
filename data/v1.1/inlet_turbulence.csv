@@ -1,0 +1,7 @@
+study,alpha_deg,turb_intensity_pct,visc_ratio,cl,cd
+intensity,4.0,5.0,10,0.6352832,0.01140931
+intensity,4.0,0.1,10,0.6353326,0.01140392
+viscosity_ratio,4.0,5.0,10,0.6352832,0.01140931
+viscosity_ratio,4.0,5.0,1,0.6353758,0.01139503
+viscosity_ratio,14.4,5.0,10,1.537729,0.03014371
+viscosity_ratio,14.4,5.0,1,1.538973,0.03003667
